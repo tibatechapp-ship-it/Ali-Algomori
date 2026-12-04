@@ -21,6 +21,10 @@
 
 [![CI](https://github.com/tibatechapp-ship-it/Ali-Algomori/actions/workflows/ci.yml/badge.svg)](https://github.com/tibatechapp-ship-it/Ali-Algomori/actions/workflows/ci.yml) ![version](https://img.shields.io/badge/version-0.20.0-3b6e4f) ![tests](https://img.shields.io/badge/tests-485_passing_%2F_12_skipped-2ea44f) ![workspace](https://img.shields.io/badge/workspace_tests-431_passing_%2F_41_skipped-8a5fb5) ![mirror](https://img.shields.io/badge/mirror-active_ADR--0009-0969da) ![license](https://img.shields.io/badge/license-GEOLOGIA_Proprietary_1.0-d9534f) ![python](https://img.shields.io/badge/python-%E2%89%A53.10-3776ab) ![i18n](https://img.shields.io/badge/i18n-%D8%B9%D8%B1%D8%A8%D9%8A%20%2F%20English-blue)
 
+**Ali-Algomori / GEOLOGIA** من إنتاج **Vixona Technologies** — استوديو هندسة ذكاء اصطناعي. للاستفسار التجاري أو التكامل أو الدعم: [vixonasupport@gmail.com](mailto:vixonasupport@gmail.com?subject=%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%D8%A9%20Ali-Algomori%20/%20GEOLOGIA).
+
+[مشاريع Vixona](https://github.com/tibatechapp-ship-it/vixona) · [طلب استشارة](mailto:vixonasupport@gmail.com?subject=%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%D8%A9%20Ali-Algomori%20/%20GEOLOGIA) · [الإبلاغ عن ثغرة](SECURITY.md) · [دليل المساهمة](CONTRIBUTING.md) · [قواعد السلوك](CODE_OF_CONDUCT.md) · [سجل الإصدارات](CHANGELOG.md)
+
 ---
 
 ## What is GEOLOGIA?
